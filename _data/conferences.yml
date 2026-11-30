@@ -105,20 +105,6 @@
   - SEC
   - WORKSHOP
   - TOOLS
-- name: USENIX Security (Cycle 1)
-  description: USENIX Security Symposium
-  year: 2027
-  link: https://www.usenix.org/conference/usenixsecurity27
-  dblp: https://dblp.org/db/conf/uss/index.html
-  deadline:
-  - 2026-08-26 23:59
-  comment: Abstract registration required (1 week before deadline AoE).
-  date: August 11-13
-  place: TBD
-  tags:
-  - SEC
-  - CONF
-  - TOP4
 - name: USENIX Security (Cycle 2)
   description: USENIX Security Symposium
   year: 2027
